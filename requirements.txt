@@ -1,0 +1,18 @@
+# Bu dosya, projedeki Python betiklerinin çalışması için gereken
+# kütüphaneleri listeler. `pip install -r requirements.txt` komutu ile
+# tüm bağımlılıklar otomatik olarak kurulabilir.
+
+# Master Node (pid_and_failsafe.py) ve HITL testi (hitl_simulation.py) için
+pyserial
+
+# HITL testi (hitl_simulation.py) için
+pytest
+unittest # (Python standart kütüphanesidir, genellikle eklenmez ama belirtmekte fayda var)
+
+# Blackbox Node (cloud_crypto_logger.py) için
+cryptography
+
+# Vision Node (visual_odometry.py) için
+# opencv-python, tam bir OpenCV kurulumu içerir. Sadece kafa takibi gibi
+# headless işlemler için opencv-python-headless daha hafif bir alternatiftir.
+opencv-python-headless
